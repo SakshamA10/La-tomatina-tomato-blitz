@@ -1,0 +1,6 @@
+{
+  "name": "La Tomatina: Tomato Blitz",
+  "description": "Fast-paced 3D La Tomatina arcade battle arena built with Three.js. Sprint diagonally across a sunlit Buñol plaza, throw low-arc tomatoes with swept collision physics and knockback, shatter brass shields, charge Golden Mega Tomato Bombs, and fight through 50 waves with El Gigante every 2 waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
