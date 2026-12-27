@@ -138,3 +138,13 @@ npm run build
 ## License
 
 Released under the [MIT License](LICENSE).
+
+---
+
+## Screenshots
+
+<img width="1917" height="902" alt="Screenshot 2026-12-27 180654" src="https://github.com/user-attachments/assets/58cb6c60-cc6c-4663-a41f-2ddfa4a95f3a" />
+<img width="1917" height="912" alt="Screenshot 2026-12-27 180623" src="https://github.com/user-attachments/assets/a832ceb8-d537-45b2-b958-bd919bced8f8" />
+<img width="1917" height="910" alt="Screenshot 2026-12-27 180535" src="https://github.com/user-attachments/assets/e12d1305-5e7d-488a-8441-193038a8a368" />
+<img width="1917" height="911" alt="Screenshot 2026-12-27 180705" src="https://github.com/user-attachments/assets/38a74715-dd1c-4917-96a7-0c87074c2a13" />
+
